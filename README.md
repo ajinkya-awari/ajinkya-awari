@@ -137,7 +137,7 @@ Status key: ✅ verified result · 🟡 measured, weak or partial · ⛔ documen
 <td valign="top" align="center">00</td>
 <td valign="top" align="left"><b><ins>SolomonoffBench</ins></b></td>
 <td valign="top" align="left">Tests whether LLMs compress sequences the way an ideal predictor would, using sequences of known, varying algorithmic complexity.</td>
-<td valign="top" align="left"><a href="https://github.com/ajinkya-awari/solomonoff-bench">↗</a> ✅ 300 sequences, 600 scored model pairs: Qwen2.5-3B sits 0.43–0.49 bits/symbol above the CTW baseline across four complexity levels.</td>
+<td valign="top" align="left"><a href="https://github.com/ajinkya-awari/solomonoff-bench">↗</a> ✅ 300 sequences, 1,200 scored model pairs (4 models, corrected 2026-12-07): Qwen2.5-0.5B–3B beat CTW depth 8 on 296–299/300; GPT-2 on 81/300. Limit: depth-8 CTW is a weak baseline; 139 tests.</td>
 </tr>
 <tr>
 <td valign="top" align="center">01</td>
